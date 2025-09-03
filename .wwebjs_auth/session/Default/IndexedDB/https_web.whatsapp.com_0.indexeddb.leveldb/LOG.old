@@ -1,0 +1,46 @@
+2025/09/03-04:47:52.471 1cd4 Reusing MANIFEST C:\Users\Aldair\Desktop\Whatssapp bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/03-04:47:52.472 1cd4 Recovering log #1945
+2025/09/03-04:47:52.507 1cd4 Reusing old log C:\Users\Aldair\Desktop\Whatssapp bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001945.log 
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1473
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1474
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1514
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1542
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1570
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1598
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1626
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1654
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1682
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1710
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1738
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1793
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1821
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1849
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1877
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1926
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1927
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1928
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1929
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1930
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1931
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1932
+2025/09/03-04:47:52.508 1cd4 Delete type=2 #1948
+2025/09/03-04:47:54.155 6004 Level-0 table #1962: started
+2025/09/03-04:47:54.179 6004 Level-0 table #1962: 210851 bytes OK
+2025/09/03-04:47:54.180 6004 Delete type=0 #1945
+2025/09/03-04:47:54.182 6004 Manual compaction at level-0 from '\x00S\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00T\x00\x00\x00' @ 0 : 0; will stop at '\x00S\x00\x00\x05' @ 3758820 : 1
+2025/09/03-04:47:54.182 6004 Compacting 1@0 + 0@1 files
+2025/09/03-04:47:54.196 6004 Generated table #1963@0: 5015 keys, 97685 bytes
+2025/09/03-04:47:54.208 6004 Generated table #1964@0: 42 keys, 3087 bytes
+2025/09/03-04:47:54.208 6004 Compacted 1@0 + 0@1 files => 100772 bytes
+2025/09/03-04:47:54.208 6004 compacted to: files[ 0 2 44 0 0 0 0 ]
+2025/09/03-04:47:54.209 6004 Delete type=2 #1962
+2025/09/03-04:47:54.209 6004 Manual compaction at level-0 from '\x00S\x00\x00\x05' @ 3758820 : 1 .. '\x00T\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/03-04:47:56.192 6004 Compacting 1@1 + 2@2 files
+2025/09/03-04:47:56.299 6004 Generated table #1965@1: 88396 keys, 2239302 bytes
+2025/09/03-04:47:56.357 6004 Generated table #1966@1: 32617 keys, 2210815 bytes
+2025/09/03-04:47:56.360 6004 Generated table #1967@1: 23 keys, 17647 bytes
+2025/09/03-04:47:56.360 6004 Compacted 1@1 + 2@2 files => 4467764 bytes
+2025/09/03-04:47:56.361 6004 compacted to: files[ 0 1 45 0 0 0 0 ]
+2025/09/03-04:47:56.361 6004 Delete type=2 #1949
+2025/09/03-04:47:56.361 6004 Delete type=2 #1950
+2025/09/03-04:47:56.361 6004 Delete type=2 #1963

@@ -1,0 +1,25 @@
+{
+  "name": "whatssapp-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "canvas": "^3.2.0",
+    "dotenv": "^17.2.2",
+    "jimp": "^0.16.1",
+    "puppeteer": "^24.18.0",
+    "qrcode-terminal": "^0.12.0",
+    "sequelize": "^6.37.7",
+    "sharp": "^0.34.3",
+    "sqlite3": "^5.1.7",
+    "whatsapp-web.js": "^1.33.2"
+  }
+}

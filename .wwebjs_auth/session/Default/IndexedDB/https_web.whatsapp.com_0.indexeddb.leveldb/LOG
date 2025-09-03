@@ -1,0 +1,68 @@
+2025/09/03-04:50:27.702 6184 Reusing MANIFEST C:\Users\Aldair\Desktop\Whatssapp bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/03-04:50:27.703 6184 Recovering log #1961
+2025/09/03-04:50:27.747 6184 Reusing old log C:\Users\Aldair\Desktop\Whatssapp bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/001961.log 
+2025/09/03-04:50:29.391 6634 Level-0 table #1970: started
+2025/09/03-04:50:29.403 6634 Level-0 table #1970: 308302 bytes OK
+2025/09/03-04:50:29.404 6634 Delete type=0 #1961
+2025/09/03-04:50:29.405 6634 Manual compaction at level-0 from '\x00T\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00U\x00\x00\x00' @ 0 : 0; will stop at '\x00T\x00\x00\x05' @ 3770873 : 1
+2025/09/03-04:50:29.405 6634 Compacting 1@0 + 1@1 files
+2025/09/03-04:50:29.421 6634 Generated table #1971@0: 6923 keys, 138857 bytes
+2025/09/03-04:50:29.423 6634 Generated table #1972@0: 112 keys, 7178 bytes
+2025/09/03-04:50:29.434 6634 Generated table #1973@0: 11 keys, 418 bytes
+2025/09/03-04:50:29.434 6634 Compacted 1@0 + 1@1 files => 146453 bytes
+2025/09/03-04:50:29.435 6634 compacted to: files[ 0 3 45 0 0 0 0 ]
+2025/09/03-04:50:29.435 6634 Delete type=2 #1970
+2025/09/03-04:50:29.436 6634 Manual compaction at level-0 from '\x00T\x00\x00\x05' @ 3770873 : 1 .. '\x00U\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/03-04:50:31.352 68b4 Compacting 1@1 + 10@2 files
+2025/09/03-04:50:31.409 68b4 Generated table #1974@1: 22172 keys, 2178131 bytes
+2025/09/03-04:50:31.487 68b4 Generated table #1975@1: 35420 keys, 2260056 bytes
+2025/09/03-04:50:31.566 68b4 Generated table #1976@1: 30795 keys, 2260885 bytes
+2025/09/03-04:50:31.653 68b4 Generated table #1977@1: 34033 keys, 2252140 bytes
+2025/09/03-04:50:31.720 68b4 Generated table #1978@1: 21074 keys, 2262616 bytes
+2025/09/03-04:50:31.758 68b4 Generated table #1979@1: 13505 keys, 2139423 bytes
+2025/09/03-04:50:31.810 68b4 Generated table #1980@1: 37491 keys, 2169681 bytes
+2025/09/03-04:50:31.918 68b4 Generated table #1981@1: 111050 keys, 2263382 bytes
+2025/09/03-04:50:32.016 68b4 Generated table #1982@1: 101815 keys, 2251947 bytes
+2025/09/03-04:50:32.132 68b4 Generated table #1983@1: 101787 keys, 2252211 bytes
+2025/09/03-04:50:32.144 68b4 Generated table #1984@1: 39 keys, 1042 bytes
+2025/09/03-04:50:32.144 68b4 Compacted 1@1 + 10@2 files => 22291514 bytes
+2025/09/03-04:50:32.145 68b4 compacted to: files[ 0 2 46 0 0 0 0 ]
+2025/09/03-04:50:32.145 68b4 Delete type=2 #1922
+2025/09/03-04:50:32.145 68b4 Delete type=2 #1923
+2025/09/03-04:50:32.145 68b4 Delete type=2 #1924
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1925
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1952
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1953
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1954
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1955
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1956
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1957
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1964
+2025/09/03-04:50:32.146 68b4 Delete type=2 #1972
+2025/09/03-04:50:32.168 4554 Compacting 1@1 + 12@2 files
+2025/09/03-04:50:32.255 4554 Generated table #1985@1: 88282 keys, 2238626 bytes
+2025/09/03-04:50:32.308 4554 Generated table #1986@1: 34116 keys, 2211671 bytes
+2025/09/03-04:50:32.343 4554 Generated table #1987@1: 2264 keys, 2149690 bytes
+2025/09/03-04:50:32.373 4554 Generated table #1988@1: 2045 keys, 2157084 bytes
+2025/09/03-04:50:32.408 4554 Generated table #1989@1: 2449 keys, 2154781 bytes
+2025/09/03-04:50:32.441 4554 Generated table #1990@1: 2733 keys, 2148831 bytes
+2025/09/03-04:50:32.470 4554 Generated table #1991@1: 2933 keys, 2143191 bytes
+2025/09/03-04:50:32.507 4554 Generated table #1992@1: 2551 keys, 2143272 bytes
+2025/09/03-04:50:32.568 4554 Generated table #1993@1: 2330 keys, 2145846 bytes
+2025/09/03-04:50:32.601 4554 Generated table #1994@1: 2665 keys, 2144265 bytes
+2025/09/03-04:50:32.606 4554 Generated table #1995@1: 126 keys, 92889 bytes
+2025/09/03-04:50:32.606 4554 Compacted 1@1 + 12@2 files => 21730146 bytes
+2025/09/03-04:50:32.607 4554 compacted to: files[ 0 1 45 0 0 0 0 ]
+2025/09/03-04:50:32.608 4554 Delete type=2 #1935
+2025/09/03-04:50:32.608 4554 Delete type=2 #1936
+2025/09/03-04:50:32.608 4554 Delete type=2 #1937
+2025/09/03-04:50:32.608 4554 Delete type=2 #1938
+2025/09/03-04:50:32.608 4554 Delete type=2 #1939
+2025/09/03-04:50:32.608 4554 Delete type=2 #1940
+2025/09/03-04:50:32.608 4554 Delete type=2 #1941
+2025/09/03-04:50:32.608 4554 Delete type=2 #1942
+2025/09/03-04:50:32.608 4554 Delete type=2 #1951
+2025/09/03-04:50:32.608 4554 Delete type=2 #1965
+2025/09/03-04:50:32.608 4554 Delete type=2 #1966
+2025/09/03-04:50:32.608 4554 Delete type=2 #1967
+2025/09/03-04:50:32.608 4554 Delete type=2 #1971
